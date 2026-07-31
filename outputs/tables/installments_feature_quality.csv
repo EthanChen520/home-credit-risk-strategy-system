@@ -1,0 +1,20 @@
+check_category,variable,value,issue_count,issue_rate,status,notes
+raw,raw_row_count,13605401,0,0.0,PASS,
+raw,raw_column_count,8,0,0.0,PASS,
+raw,raw_customer_count,339587,0,0.0,PASS,
+raw,raw_previous_loan_count,997752,0,0.0,PASS,
+key,duplicate_installment_key_count,640905,640905,0.04948340469728113,WARN,Combined as split-payment events; not deleted
+key,duplicate_installment_row_count,1294388,1294388,0.09513780593456966,INFO,
+amount,zero_installment_amount_count,290,290,2.131506451004274e-05,WARN,Safe division returns NaN
+amount,missing_payment_amount_count,2905,2905,0.00021351814621266952,INFO,Explicitly represented by IS_UNPAID
+aggregation,aggregated_history_customer_count,339587,0,0.0,PASS,
+aggregation,final_application_customer_count,307511,0,0.0,PASS,
+aggregation,duplicate_customer_count,0,0,0.0,PASS,
+coverage,applicants_without_installments_count,15868,15868,0.051601406128561254,INFO,
+missing,nan_cell_count,588329,0,0.0,INFO,Expected for absent or unobservable history
+finite,infinity_count,0,0,0.0,PASS,
+schema,constant_feature_count,0,0,0.0,PASS,
+schema,all_missing_feature_count,0,0,0.0,PASS,
+schema,duplicate_column_count,0,0,0.0,PASS,
+join,application_bureau_rows_before,307511,0,0.0,PASS,
+join,application_bureau_installments_rows_after,307511,0,0.0,PASS,
