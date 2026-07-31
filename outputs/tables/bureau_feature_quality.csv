@@ -1,0 +1,18 @@
+check_category,variable,value,issue_count,status,notes
+bureau,raw_row_count,1716428,0,PASS,
+bureau,unique_account_count,1716428,0,PASS,
+bureau,unique_customer_count,305811,0,PASS,
+bureau_balance,raw_row_count,27299925,0,PASS,
+bureau_balance,unique_account_count,817395,0,PASS,
+bureau_balance,unmatched_account_count,43041,43041,WARN,
+aggregation,aggregated_bureau_customer_count,305811,0,PASS,
+aggregation,duplicate_customer_count,0,0,PASS,
+join,application_rows_before,307511,0,PASS,
+join,application_rows_after,307511,0,PASS,
+missing,nan_cell_count,2985628,0,INFO,Expected for no/unknown history; LightGBM handles NaN
+finite,infinity_count,0,0,PASS,
+schema,duplicate_column_count,0,0,PASS,
+schema,constant_feature_count,0,0,PASS,
+schema,all_missing_feature_count,0,0,PASS,
+schema,train_valid_columns_match,1,0,PASS,
+point_in_time,positive_DAYS_CREDIT_UPDATE_removed,17,0,INFO,
