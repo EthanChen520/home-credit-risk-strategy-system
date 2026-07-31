@@ -1,0 +1,21 @@
+check_category,variable,value,issue_count,issue_rate,status,notes
+dataset,raw_row_count,307511.0,0,0.0,PASS,application_train.csv
+dataset,raw_column_count,122.0,0,0.0,PASS,application_train.csv
+key,SK_ID_CURR_unique_count,307511.0,0,0.0,PASS,One row per current application customer
+target,TARGET_negative_count,282686.0,0,0.0,PASS,
+target,TARGET_positive_count,24825.0,0,0.0,PASS,
+target,TARGET_default_rate,0.08072881945686496,0,0.0,PASS,
+missing,TARGET_missing_count,0.0,0,0.0,PASS,
+missing,SK_ID_CURR_missing_count,0.0,0,0.0,PASS,
+non_finite,all_numeric_columns,0.0,0,0.0,PASS,Counts positive and negative infinity; excludes NaN
+sentinel_365243,DAYS_EMPLOYED,55374.0,55374,0.18007160719453938,WARN,Sentinel must be converted to missing during fold-fitted preprocessing
+sentinel_365243,DAYS_BIRTH,0.0,0,0.0,PASS,Sentinel must be converted to missing during fold-fitted preprocessing
+sentinel_365243,DAYS_ID_PUBLISH,0.0,0,0.0,PASS,Sentinel must be converted to missing during fold-fitted preprocessing
+sentinel_365243,DAYS_LAST_PHONE_CHANGE,0.0,0,0.0,PASS,Sentinel must be converted to missing during fold-fitted preprocessing
+sentinel_365243,DAYS_REGISTRATION,0.0,0,0.0,PASS,Sentinel must be converted to missing during fold-fitted preprocessing
+split,train_row_count,246008.0,0,0.0,PASS,
+split,valid_row_count,61503.0,0,0.0,PASS,
+split,train_default_rate,0.08072908198107379,0,0.0,PASS,
+split,valid_default_rate,0.08072776937710356,0,0.0,PASS,
+split,train_valid_customer_overlap,0.0,0,0.0,PASS,
+split,row_count_conservation,307511.0,0,0.0,PASS,Train plus validation rows equal raw rows
