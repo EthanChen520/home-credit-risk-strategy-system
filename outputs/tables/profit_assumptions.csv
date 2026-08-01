@@ -1,0 +1,9 @@
+parameter,base_value,unit,description,source_type,notes
+annual_interest_yield,0.18,rate,Annual interest yield applied to AMT_CREDIT,Simulated assumption,Portfolio-project scenario input; not Home Credit operating data
+funding_cost_rate,0.06,rate,Annual funding cost applied to AMT_CREDIT,Simulated assumption,Portfolio-project scenario input; not Home Credit operating data
+operating_cost_per_approved_loan,500.0,currency per approved loan,Operating cost incurred before loan disbursement,Simulated assumption,Portfolio-project scenario input; not Home Credit operating data
+acquisition_cost_per_approved_loan,300.0,currency per approved loan,Acquisition cost incurred before loan disbursement,Simulated assumption,Portfolio-project scenario input; not Home Credit operating data
+collection_cost_per_defaulted_loan,1000.0,currency per defaulted loan,Collection cost for a realized or expected default,Simulated assumption,Portfolio-project scenario input; not Home Credit operating data
+lgd,0.7,rate,Loss given default applied to exposure at default,Simulated assumption,Portfolio-project scenario input; not Home Credit operating data
+ead_factor,1.0,rate,Share of AMT_CREDIT assumed exposed at default,Simulated assumption,Portfolio-project scenario input; not Home Credit operating data
+revenue_realization_factor_for_defaulted_loans,0.25,rate,Share of normal interest realized when a customer defaults,Simulated assumption,Portfolio-project scenario input; not Home Credit operating data
