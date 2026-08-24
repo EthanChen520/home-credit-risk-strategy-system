@@ -1,17 +1,31 @@
-# Data
-data/*.csv
-data/*.zip
+# Raw and large local data
 data/raw/
+data/interim/
 data/processed/
+*.zip
+*.7z
+*.gz
+*.parquet
+
+# Regenerable local model binaries
+outputs/models/*.joblib
 
 # Python
 __pycache__/
+.pytest_cache/
 *.pyc
 .venv/
 venv/
+env/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.log
+*.bak
 
 # Environment
 .env
@@ -23,3 +37,4 @@ venv/
 # System
 .DS_Store
 Thumbs.db
+Desktop.ini
